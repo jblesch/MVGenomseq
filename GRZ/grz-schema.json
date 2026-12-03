@@ -360,7 +360,7 @@
                 },
                 "libraryType":{
                   "type":"string",
-                  "description":"Library type: 'wgs' whole genome sequencing, 'wes' whole exome sequencing, 'panel' a targeted gene panel, each with an '_lr' variant for long-read sequencing; 'other' a library type not covered by this list.",
+                  "description":"Library type: 'wgs' whole genome sequencing, 'wes' whole exome sequencing, 'wts' whole transcriptome sequencing (RNA, requires sequenceType 'rna'), 'panel' a targeted gene panel, each with an '_lr' variant for long-read sequencing; 'other' a library type not covered by this list.",
                   "enum":[
                     "panel",
                     "panel_lr",
@@ -368,6 +368,8 @@
                     "wes_lr",
                     "wgs",
                     "wgs_lr",
+                    "wts",
+                    "wts_lr",
                     "other"
                   ]
                 },
